@@ -32,8 +32,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5b58203cae` | Εσύ; | Esí? | and you? (to a friend) |  |
 | `160605d9b2` | εσείς | esís | example in the note for: and you? (to a friend) |  |
 | `2903cfdd67` | Εσείς; | Esís? | and you? (politely) |  |
-| `214a7a9059` | Με λένε Μαρία. | Me léne María. | my name is {Nikos/Maria} |  |
-| `ab19b6f5d2` | Νίκο | Níko | example in the note for: my name is {Nikos/Maria} |  |
+| `214a7a9059` | Με λένε Μαρία. | Me léne María. | my name is Maria |  |
+| `ab19b6f5d2` | Νίκο | Níko | example in the note for: my name is Maria |  |
 | `98c3cf4183` | Πώς σε λένε; | Pos se léne? | what's your name? (to a friend) |  |
 | `8c33914171` | σε λένε; | se léne? | part of: what's your name? (to a friend) |  |
 | `b5ce6c766b` | Πώς | Pos | example in the note for: what's your name? (to a friend) |  |
@@ -52,8 +52,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cf5984fe94` | γεια | ya | example in the note for: goodbye |  |
 | `d9e9256cdb` | Τα λέμε! | Ta léme! | see you later |  |
 | `5b46f4d47e` | Καλημέρα σας! | Kaliméra sas! | conversation: Good morning! |  |
-| `b93281dc13` | Καλημέρα! Με λένε Μαρία. | Kaliméra! Me léne María. | conversation: Good morning! My name is {Nikos/Maria}. |  |
-| `88ab5466fb` | Χάρηκα, Νίκο! | Khárika, Níko! | conversation: Nice to meet you, {>Nikos/Maria}! |  |
+| `b93281dc13` | Καλημέρα! Με λένε Μαρία. | Kaliméra! Me léne María. | conversation: Good morning! My name is Maria. |  |
+| `88ab5466fb` | Χάρηκα, Νίκο! | Khárika, Níko! | conversation: Nice to meet you, Nikos! |  |
 | `6031a10e10` | Κι εγώ. Τι κάνετε; | Ki eghó. Ti kánete? | conversation: Me too. How are you? |  |
 | `4cdd0d99e0` | Καλά, ευχαριστώ. Εσείς; | Kalá, efkharistó. Esís? | conversation: Fine, thank you. And you? |  |
 | `6d3869d2f2` | Πολύ καλά. Ευχαριστώ! | Polí kalá. Efkharistó! | conversation: Very well. Thank you! |  |
@@ -635,7 +635,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `cc7b20e539` | Πράγματα | Prághmata | example in the note for: can I leave my things here? |  |
 | `c907556d40` | Ξυπνάω νωρίς. | Xipnáo norís. | I get up early |  |
 | `e056195dc9` | Νωρίς | Norís | example in the note for: I get up early |  |
-| `0b7be58ca0` | Καλησπέρα! Έχω κράτηση στο όνομα Μαρία. | Kalispéra! Ékho krátisi sto ónoma María. | conversation: Good evening! I have a reservation in the name of {Nikos/Maria}. |  |
+| `0b7be58ca0` | Καλησπέρα! Έχω κράτηση στο όνομα Μαρία. | Kalispéra! Ékho krátisi sto ónoma María. | conversation: Good evening! I have a reservation in the name of Maria. |  |
 | `1e2232f6b3` | Καλώς ήρθατε! Ένα δωμάτιο για τρεις νύχτες; | Kalós írthate! Éna dhomátio ya tris níkhtes? | conversation: Welcome! A room for three nights? |  |
 | `3ef7ece2a9` | Ναι, με θέα στη θάλασσα. | Ne, me théa sti thálasa. | conversation: Yes, with a view of the sea. |  |
 | `bb1cee5c90` | Βέβαια. Το κλειδί σας. Είναι στον δεύτερο όροφο. | Vévea. To klidhí sas. Íne ston dhéftero órofo. | conversation: Of course. Your key. It's on the second floor. |  |
@@ -696,7 +696,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Greek | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `bf9592d2be` | Από εδώ ο άντρας μου. | Apó edhó o ándras mu. | this is my {wife/husband} |  |
+| `bf9592d2be` | Από εδώ ο άντρας μου. | Apó edhó o ándras mu. | this is my husband |  |
 | `52acb3cd0d` | Η μητέρα μου. | I mitéra mu. | my mother |  |
 | `e59b45e2c4` | μαμά | mamá | example in the note for: my mother |  |
 | `1258ab4bab` | Ο πατέρας μου. | O patéras mu. | my father |  |
@@ -1011,9 +1011,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `64e2c1554f` | Παρακαλώ; | Parakaló? | hello? (answering the phone) |  |
 | `93d9c47fc9` | Ναι; | Ne? | example in the note for: hello? (answering the phone) |  |
 | `a67d58b4c9` | Εμπρός; | Embrós? | example in the note for: hello? (answering the phone) |  |
-| `f92d614171` | Γεια, είμαι η Μαρία. | Ya, íme i María. | hi, it's {Nikos/Maria} |  |
-| `e9ec069f1f` | είμαι η Μαρία. | íme i María. | part of: hi, it's {Nikos/Maria} |  |
-| `5e6260e4d3` | ο Νίκος | o Níkos | example in the note for: hi, it's {Nikos/Maria} |  |
+| `f92d614171` | Γεια, είμαι η Μαρία. | Ya, íme i María. | hi, it's Maria |  |
+| `e9ec069f1f` | είμαι η Μαρία. | íme i María. | part of: hi, it's Maria |  |
+| `5e6260e4d3` | ο Νίκος | o Níkos | example in the note for: hi, it's Maria |  |
 | `a1d2f66328` | Είναι εκεί η Ελένη; | Íne ekí i Eléni? | is Elena there? |  |
 | `f9a5844edb` | η Ελένη; | i Eléni? | part of: is Elena there? |  |
 | `2520647c14` | Μπορώ να μιλήσω με τον Γιάννη; | Boró na milíso me ton Yáni? | can I speak to Yannis? |  |
@@ -1052,7 +1052,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8d5720f719` | Φιλί | Filí | example in the note for: kisses! (at the end of a call) |  |
 | `238e97f70c` | Φιλάκια | Filákya | example in the note for: kisses! (at the end of a call) |  |
 | `a723b022a4` | Ναι; Παρακαλώ; | Ne? Parakaló? | conversation: Yes? Hello? |  |
-| `b7e218d626` | Γεια σας, είμαι η Μαρία. Είναι εκεί ο Γιάννης; | Ya sas, íme i María. Íne ekí o Yánis? | conversation: Hello, it's {Nikos/Maria}. Is Yannis there? |  |
+| `b7e218d626` | Γεια σας, είμαι η Μαρία. Είναι εκεί ο Γιάννης; | Ya sas, íme i María. Íne ekí o Yánis? | conversation: Hello, it's Maria. Is Yannis there? |  |
 | `3b4459492f` | Όχι, δεν είναι εδώ. | Óhi, dhen íne edhó. | conversation: No, he isn't here. |  |
 | `80e1949de6` | Βέβαια. Μια στιγμή… Ναι; | Vévea. Mia stighmí… Ne? | conversation: Of course. One moment… Yes? |  |
 | `434163e60f` | Θα πάρω αύριο το πρωί. | Tha páro ávrio to proí. | conversation: I'll call tomorrow morning. |  |
