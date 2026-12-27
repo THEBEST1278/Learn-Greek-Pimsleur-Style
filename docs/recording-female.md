@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1660 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1692 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1855,3 +1855,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c14405196b` | τσάντα | tsánda | example for τσ: a bag |  |
 | `1c39465f4f` | ταυ ζήτα | taf zíta | name of τζ (letter) |  |
 | `63edf6fa81` | τζατζίκι | dzadzíki | example for τζ: tzatziki |  |
+
+## Short texts
+
+| File name | Greek | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2ed60f61e4` | ανοιχτά | anikhtá | Signs in town: Open |  |
+| `2ead560bb1` | σήμερα κλειστά | símera klistá | Signs in town: Closed today |  |
+| `2932ae8127` | τουαλέτα | tualéta | Signs in town: Toilet |  |
+| `78d57dda6a` | φαρμακείο | farmakío | Signs in town: Pharmacy |  |
+| `dddd756084` | γεια σου! με λένε Μαρία. | ya su! me léne María. | Maria introduces herself: Hello! My name is Maria. |  |
+| `ba1056324d` | μένω στην Αθήνα. | méno stin Athína. | Maria introduces herself: I live in Athens. |  |
+| `d341570f49` | είμαι τριάντα και είμαι δασκάλα. | íme triánda ke íme dhaskála. | Maria introduces herself: I'm thirty, and I'm a teacher. |  |
+| `59a64aac6c` | είμαι παντρεμένη και έχω δύο παιδιά. | íme pandreméni ke ékho dhío pedhyá. | Maria introduces herself: I'm married and I have two children. |  |
+| `68cc5b2031` | μου αρέσει η μουσική. | mu arési i musikí. | Maria introduces herself: I like music. |  |
+| `cf95c6692d` | πήγαινε στην αγορά, σε παρακαλώ. | píyene stin aghorá, se parakaló. | A shopping list: Please go to the market. |  |
+| `5ff8e67f3f` | χρειαζόμαστε ψωμί, γάλα και αυγά. | khriazómaste psomí, ghála ke avghá. | A shopping list: We need bread, milk and eggs. |  |
+| `2562262dc1` | και ένα κιλό ντομάτες. | ke éna kiló domátes. | A shopping list: And a kilo of tomatoes. |  |
+| `8efd264837` | μην αγοράσεις ψάρι: είναι πολύ ακριβό. | min aghorásis psári: íne polí akrivó. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `b4dc289b32` | ευχαριστώ! τα λέμε το βράδυ. | efkharistó! ta léme to vrádhi. | A shopping list: Thank you! See you this evening. |  |
+| `a7ba309928` | γεια σου! τώρα είμαι στη Θεσσαλονίκη. | ya su! tóra íme sti Thesaloníki. | A message from Thessaloniki: Hi! I'm in Thessaloniki now. |  |
+| `51f9f9723b` | είναι η πρώτη μου φορά εδώ και είναι πολύ ωραία. | íne i próti mu forá edhó ke íne polí oréa. | A message from Thessaloniki: This is my first time here, and it's very beautiful. |  |
+| `7a11e36e6e` | χθες πήγα στο μουσείο. | khthes pígha sto musío. | A message from Thessaloniki: Yesterday I went to the museum. |  |
+| `0d7ea49b4f` | το φαγητό είναι πολύ νόστιμο και φτηνό. | to fayitó íne polí nóstimo ke ftinó. | A message from Thessaloniki: The food is very good, and it's cheap. |  |
+| `c8d2755e88` | αύριο θα βρέξει, γι' αυτό θα μείνω στο ξενοδοχείο. | ávrio tha vréxi, yi' aftó tha míno sto xenodhohío. | A message from Thessaloniki: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `c1f40b6e24` | μου λείπεις! | mu lípis! | A message from Thessaloniki: I miss you! |  |
+| `ad3d43c286` | γεια σου, αγάπη μου! πώς είσαι σήμερα; | ya su, aghápi mu! pos íse símera? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `f4dac96bfe` | η μαμά σου λέει ότι έχεις πυρετό. | i mamá su léi óti éhis piretó. | A message from Grandma: Your mum says you have a fever. |  |
+| `5d7c150384` | πιες τσάι και κοιμήσου πολύ. | pies tsái ke kimísu polí. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `d6bdcf1882` | μην πας στη δουλειά αύριο. | min pas sti dhulyá ávrio. | A message from Grandma: Don't go to work tomorrow. |  |
+| `1d2d373b16` | προσεύχομαι για σένα. | proséfkhome ya séna. | A message from Grandma: I'm praying for you. |  |
+| `7af2008148` | περαστικά! ο Θεός να σε ευλογεί! | perastiká! o Theós na se evloyí! | A message from Grandma: Get well soon. God bless you! |  |
+| `988648e9d3` | μια μέρα η Ελένη πήγε στην αγορά. | mia méra i Eléni píye stin aghorá. | The lost wallet: One day Eleni went to the market. |  |
+| `e36c310d94` | ξαφνικά είπε: "πού είναι το πορτοφόλι μου;" | xafniká ípe: "pu íne to portofóli mu?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `3aed2813f0` | ανησυχούσε πολύ. | anisikhúse polí. | The lost wallet: She was very worried. |  |
+| `be03720d87` | ένας άντρας είπε: "είναι δικό σας το πορτοφόλι;" | énas ándras ípe: "íne dhikó sas to portofóli?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `84c4482a62` | "ναι! ευχαριστώ!" είπε η Ελένη. | "ne! efkharistó!" ípe i Eléni. | The lost wallet: “Yes! Thank you!” said Eleni. |  |
+| `e3dc498ddd` | στο τέλος ήταν χαρούμενη. "δόξα τω Θεώ!" | sto télos ítan kharúmeni. "dhóxa to Theó!" | The lost wallet: In the end she was happy. “Thank God!” |  |

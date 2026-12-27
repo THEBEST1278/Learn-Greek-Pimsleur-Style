@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1660 recorded so far.
+For a man: these are the forms a man says. 0 of 1675 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1855,3 +1855,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c14405196b` | τσάντα | tsánda | example for τσ: a bag |  |
 | `1c39465f4f` | ταυ ζήτα | taf zíta | name of τζ (letter) |  |
 | `63edf6fa81` | τζατζίκι | dzadzíki | example for τζ: tzatziki |  |
+
+## Short texts
+
+| File name | Greek | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2ed60f61e4` | ανοιχτά | anikhtá | Signs in town: Open |  |
+| `2ead560bb1` | σήμερα κλειστά | símera klistá | Signs in town: Closed today |  |
+| `2932ae8127` | τουαλέτα | tualéta | Signs in town: Toilet |  |
+| `78d57dda6a` | φαρμακείο | farmakío | Signs in town: Pharmacy |  |
+| `88a4b83359` | γεια σου! συγγνώμη που άργησα. | ya su! sighnómi pu áryisa. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `f2fa5b66c7` | βρέχει πολύ. | vréhi polí. | A friend who's late: It's raining a lot. |  |
+| `1ac4035c87` | είμαι στο λεωφορείο. | íme sto leoforío. | A friend who's late: I'm on the bus. |  |
+| `dd041ae6d7` | σε δέκα λεπτά είμαι στο καφέ. | se dhéka leptá íme sto kafé. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `6c244020e0` | πεινάω πολύ! τα λέμε! | pináo polí! ta léme! | A friend who's late: I'm very hungry! See you soon! |  |
+| `988648e9d3` | μια μέρα η Ελένη πήγε στην αγορά. | mia méra i Eléni píye stin aghorá. | The lost wallet: One day Eleni went to the market. |  |
+| `e36c310d94` | ξαφνικά είπε: "πού είναι το πορτοφόλι μου;" | xafniká ípe: "pu íne to portofóli mu?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `3aed2813f0` | ανησυχούσε πολύ. | anisikhúse polí. | The lost wallet: She was very worried. |  |
+| `be03720d87` | ένας άντρας είπε: "είναι δικό σας το πορτοφόλι;" | énas ándras ípe: "íne dhikó sas to portofóli?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `84c4482a62` | "ναι! ευχαριστώ!" είπε η Ελένη. | "ne! efkharistó!" ípe i Eléni. | The lost wallet: “Yes! Thank you!” said Eleni. |  |
+| `e3dc498ddd` | στο τέλος ήταν χαρούμενη. "δόξα τω Θεώ!" | sto télos ítan kharúmeni. "dhóxa to Theó!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -975,3 +975,19 @@ return {
   "\u03ce\u03c1\u03b5\u03c2": L("hours", ["hours"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "ανοιχτά": { en: "open", match: ["open"] },
+  "κλειστά": { en: "closed", match: ["closed"] },
+  "χρειαζόμαστε": { en: "we need", match: ["we need"] },
+  "αυγά": { en: "eggs", match: ["eggs"] },
+  "αγοράσεις": { en: "(don't) buy", match: ["buy"] },
+  "γι": { en: "for (γι' αυτό: that's why)", match: ["for"] },
+  "γι'": { en: "for (γι' αυτό: that's why)", match: [] },
+  "λέει": { en: "(he, she) says", match: ["says"] },
+  "πιες": { en: "drink!", match: ["drink"] },
+  "κοιμήσου": { en: "sleep!", match: ["sleep"] },
+  "πας": { en: "(don't) go; you go", match: ["go"] },
+  "ανησυχούσε": { en: "(he, she) was worried", match: ["was", "worried"] },
+});
